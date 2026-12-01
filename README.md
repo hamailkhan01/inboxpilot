@@ -2,7 +2,7 @@
 
 An AI agent that reads incoming business emails and **acts on them**: it classifies each one, checks and updates the CRM, finds free meeting slots, creates follow-up tasks, escalates sensitive cases to the owner, and drafts a reply. **Nothing is sent until a human approves it.**
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** [inboxpilot-one.vercel.app](https://inboxpilot-one.vercel.app)
 
 ![Agent steps](docs/screenshots/agent-steps.png)
 
